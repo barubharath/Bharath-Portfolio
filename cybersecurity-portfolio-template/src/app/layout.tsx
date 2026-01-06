@@ -66,7 +66,7 @@ export default async function RootLayout({
         />
       </head>
       <body className={`${spaceMono.variable} ${inter.variable} font-sans`} suppressHydrationWarning>
-        
+         <WebVitalsMonitor />
         <LazyMotionWrapper>
           {children}
         </LazyMotionWrapper>
